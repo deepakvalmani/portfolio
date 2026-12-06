@@ -1,0 +1,7 @@
+# Only the website is tracked. Raw videos, screenshots and the CV stay local.
+*
+!.gitignore
+!README.md
+!index.html
+!media/
+!media/**
