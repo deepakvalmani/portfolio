@@ -1,4 +1,4 @@
-# Jiya Turshani — Portfolio
+# Portfolio
 
 Static portfolio site: video editor and social media marketer, Karachi.
 
